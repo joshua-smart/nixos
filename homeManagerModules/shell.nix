@@ -146,6 +146,7 @@
 
     extraConfig = ''
       set -g status-left-length 20
+      set -g focus-events on
     '';
   };
 
