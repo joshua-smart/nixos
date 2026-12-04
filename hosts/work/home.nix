@@ -40,6 +40,7 @@
   programs.vscodium.enable = true;
   programs.claude-code = {
     enable = true;
+    package = pkgs.unstable.claude-code;
     # Written to ~/.claude/CLAUDE.md (global instructions for every session).
     context = ./CLAUDE.md;
     # GitHub MCP server. The bearer token comes from the gh CLI browser login, so no PAT is stored.
@@ -51,7 +52,7 @@
       ''}";
     };
     settings.model = "claude-haiku-4-5-20251001";
-    settings.permissions.defaultMode = "auto";
+    settings.permissions.defaultMode = "plan";
     # rtk rewrites Bash commands (git, ls, grep, ...) to token-saving equivalents.
     settings.hooks.PreToolUse = [
       {
