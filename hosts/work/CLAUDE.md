@@ -38,6 +38,8 @@
 
 - Use MCP when available over alternative methods except when directly prompted by the user
 
+- Also use plugins whenever possible over shell commands (particularly GitHub)
+
 # Git
 
 - Before doing any work in a Git repo, pull from remote default and create a new branch

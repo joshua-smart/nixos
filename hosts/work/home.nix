@@ -34,11 +34,23 @@
     user = "git";
   };
 
+  # One-time browser login: gh auth login --web
+  programs.gh.enable = true;
+
   programs.vscodium.enable = true;
   programs.claude-code = {
     enable = true;
     # Written to ~/.claude/CLAUDE.md (global instructions for every session).
     context = ./CLAUDE.md;
+    # GitHub MCP server. The bearer token comes from the gh CLI browser login, so no PAT is stored.
+    mcpServers.github = {
+      type = "http";
+      url = "https://api.githubcopilot.com/mcp/";
+      headersHelper = "${pkgs.writeShellScript "github-mcp-headers" ''
+        echo "{\"Authorization\": \"Bearer $(${pkgs.gh}/bin/gh auth token)\"}"
+      ''}";
+    };
+    settings.model = "claude-sonnet-5-5";
     # rtk rewrites Bash commands (git, ls, grep, ...) to token-saving equivalents.
     settings.hooks.PreToolUse = [
       {
@@ -67,5 +79,6 @@
     rectangle
     opencode
     myPackages.claude-desktop
+    rtk
   ];
 }
