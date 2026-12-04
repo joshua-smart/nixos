@@ -50,7 +50,7 @@
         echo "{\"Authorization\": \"Bearer $(${pkgs.gh}/bin/gh auth token)\"}"
       ''}";
     };
-    settings.model = "claude-sonnet-5-5";
+    settings.model = "claude-haiku-4-5-20251001";
     # rtk rewrites Bash commands (git, ls, grep, ...) to token-saving equivalents.
     settings.hooks.PreToolUse = [
       {
