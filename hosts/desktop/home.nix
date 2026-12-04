@@ -1,14 +1,10 @@
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 {
   imports = [ ../../homeManagerModules ];
 
   services = {
     udiskie.enable = true;
     syncthing.enable = true;
-    easyeffects = {
-      enable = true;
-      preset = "denoise";
-    };
     trayscale.enable = true;
   };
 
@@ -31,7 +27,6 @@
     gimp
     inkscape
     antimicrox
-    # maptool
     qbittorrent
     prismlauncher
     freecad
@@ -39,5 +34,9 @@
     myPackages.magicq
     myPackages.cue-view
     myPackages.ksa
+    myPackages.anycubic-slicer-next
+    openscad
+    element-desktop
+    orca-slicer
   ];
 }

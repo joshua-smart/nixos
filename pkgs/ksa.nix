@@ -24,12 +24,13 @@
   dotnet-runtime_10,
   makeDesktopItem,
 }:
-stdenvNoCC.mkDerivation (finalAttrs: {
-  version = "2026.5.6.4337"; # Bump to update
+stdenvNoCC.mkDerivation (finalAttrs: rec {
+  version = "2026.7.9.5018"; # Bump to update
   pname = "ksa";
   src = fetchurl {
-    url = "https://ksa-linux.ahwoo.com/download?file=setup_ksa_v${finalAttrs.version}.tar.gz";
-    sha256 = "sha256-O+YoQjhV5AQ5J94bR6IEvW5r8jCicvHV8b7C4EoIHjU=";
+    name = "setup_ksa_v${version}.tar.gz";
+    url = "https://ksa-linux.aa5e8942dc923bc6bb7f40be4f2e4a41.r2.cloudflarestorage.com/setup_ksa_v2026.7.9.5018.tar.gz?X-Amz-Expires=86400&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c8413af1083b474af8ba9d91e4defe93%2F20260725%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260725T120623Z&X-Amz-SignedHeaders=host&X-Amz-Signature=5397eca006ba83d87b6a4e42dcf31025ec0007748cad7443ba1117cb36650cc2";
+    sha256 = "sha256-9OL05WYi01ZD4aCW2G9B4U4L88NubnOWpo2tZ+NgxWE=";
   };
 
   dontBuild = true;

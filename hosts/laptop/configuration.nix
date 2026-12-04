@@ -20,7 +20,7 @@
     # wireshark.enable = true;
   };
 
-  # users.users.js.extraGroups = [ "wireshark" ];
+  users.users.js.extraGroups = [ "dialout" ];
 
   # virtualisation.virtualbox.host.enable = true;
   # users.extraGroups.vboxusers.members = [ "js" ];

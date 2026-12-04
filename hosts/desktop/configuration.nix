@@ -14,7 +14,6 @@
   sops.defaultSopsFile = ./secrets.yaml;
 
   virtualisation.docker.enable = true;
-  virtualisation.virtualbox.host.enable = true;
 
   networking.firewall.allowedTCPPorts = [
     3000
@@ -22,15 +21,8 @@
   ];
 
   environment.systemPackages = with pkgs; [
-    wireguard-tools
-    protonvpn-gui
-    wireshark
-    openssl.dev
     openssl
   ];
-
-  programs.wireshark.enable = true;
-  users.users.js.extraGroups = [ "wireshark" ];
 
   nix.flake = "/home/js/Projects/nixos";
 
@@ -76,5 +68,4 @@
       (deflayer default esc mute f1)
     '';
   };
-
 }

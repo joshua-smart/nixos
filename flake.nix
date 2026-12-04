@@ -6,6 +6,8 @@
 
     nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
 
+    nixpkgs-orca-slicer.url = "github:FirelightFlagboy/nixpkgs/1d6b6f1d0c8b03f806b753bebcf1f4e6bc9d1e72";
+
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -26,6 +28,7 @@
     {
       nixpkgs,
       nixpkgs-unstable,
+      nixpkgs-orca-slicer,
       home-manager,
       sops-nix,
       nix-index-database,
@@ -48,6 +51,7 @@
               callPackage = final.callPackage;
               directory = ./pkgs;
             };
+            orca-slicer = (import nixpkgs-orca-slicer { inherit system; }).orca-slicer;
           })
         ];
       };

@@ -69,7 +69,7 @@ in
 
           # media keys
           ", XF86MonBrightnessUp, exec, ${brightnessctl} s +5%"
-          ", XF86MonBrightnessDown, exec, ${brightnessctl} s -5%"
+          ", XF86MonBrightnessDown, exec, ${brightnessctl} s 5%-"
           "$mod, XF86MonBrightnessDown, exec, ${brightnessctl} s 1%"
           "$mod, XF86MonBrightnessUp, exec, ${brightnessctl} s 100%"
           ", XF86AudioMute, exec, ${wpctl} set-mute @DEFAULT_AUDIO_SINK@ toggle"

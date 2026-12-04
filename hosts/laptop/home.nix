@@ -20,6 +20,8 @@
     freecad
     myPackages.cue-view
     librewolf
+    myPackages.anycubic-slicer-next
+    openscad
   ];
 
   wayland.windowManager.hyprland = {
