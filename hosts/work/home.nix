@@ -51,7 +51,7 @@
         echo "{\"Authorization\": \"Bearer $(${pkgs.gh}/bin/gh auth token)\"}"
       ''}";
     };
-    settings.model = "claude-haiku-4-5-20251001";
+    settings.model = "claude-haiku-5-5";
     settings.permissions.defaultMode = "plan";
     settings.outputStyle = "Concise";
     # rtk rewrites Bash commands (git, ls, grep, ...) to token-saving equivalents.
