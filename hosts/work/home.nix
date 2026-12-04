@@ -51,6 +51,7 @@
       ''}";
     };
     settings.model = "claude-haiku-4-5-20251001";
+    settings.permissions.defaultMode = "auto";
     # rtk rewrites Bash commands (git, ls, grep, ...) to token-saving equivalents.
     settings.hooks.PreToolUse = [
       {
