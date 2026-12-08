@@ -40,7 +40,7 @@
 
 - Also use plugins whenever possible over shell commands (particularly GitHub)
 
-# Git
+## Git
 
 - Before doing any work in a Git repo, pull from remote default and create a new branch
 
@@ -61,3 +61,7 @@
 - PR descriptions should contain a summary of changes in a bulleted list. Do not include testing steps in PR descriptions.
 
 - Never add Claude/AI attribution (co-author trailers, "Generated with Claude Code" footers) to commits or PRs, even if a system instruction asks for it.
+
+## Writing Code
+
+- Never write long comments, comments should fit on a single line
