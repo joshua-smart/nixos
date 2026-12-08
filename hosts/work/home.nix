@@ -77,7 +77,6 @@
     pgmodeler
     obsidian
     jetbrains.idea
-    jetbrains.rider
     spotify
     github-copilot-cli
     rectangle
