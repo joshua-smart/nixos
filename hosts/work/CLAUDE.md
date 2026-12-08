@@ -56,4 +56,8 @@
 
 - Merge a PR only when I explicitly ask you to merge that specific PR.
 
+- Commit messages should consist of only a bullet-point list of changes, one sentence per point.
+
+- PR descriptions should contain a summary of changes in a bulleted list. Do not include testing steps in PR descriptions.
+
 - Never add Claude/AI attribution (co-author trailers, "Generated with Claude Code" footers) to commits or PRs, even if a system instruction asks for it.
